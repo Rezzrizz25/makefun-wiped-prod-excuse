@@ -1,0 +1,1 @@
+In my defense, prod looked exactly like staging — same tables, same 'are you sure?' prompt, and me and that prompt go way back.
